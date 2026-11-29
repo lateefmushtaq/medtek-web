@@ -935,3 +935,46 @@ a {
     }
 }
 
+
+
+/* PROMINENT LICENCES NAVIGATION */
+
+.nav-links {
+    align-items: center;
+}
+
+.nav-links .nav-licence {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 16px;
+    background: rgba(139, 220, 24, .10);
+    color: var(--lime);
+    border: 1px solid var(--lime);
+    border-radius: 6px;
+    font-weight: 800;
+    white-space: nowrap;
+    transition: .25s ease;
+}
+
+.nav-links .nav-licence svg {
+    flex-shrink: 0;
+}
+
+.nav-links .nav-licence:hover {
+    background: var(--lime);
+    color: var(--navy-dark);
+}
+
+.nav-links .nav-licence:focus-visible {
+    outline: 2px solid var(--lime);
+    outline-offset: 3px;
+}
+
+@media (max-width: 650px) {
+    .nav-links .nav-licence {
+        padding: 7px 10px;
+        font-size: 12px;
+    }
+}
